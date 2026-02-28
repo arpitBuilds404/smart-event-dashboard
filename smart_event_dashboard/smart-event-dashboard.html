@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/smart_event_dashboard/style.css"
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>
+                <div class="header-icon">🎯</div>
+                Smart Event Dashboard
+            </h1>
+        </div>
+
+        <div class="top-section">
+         
+            <div class="card">
+                <h2>Add New Event</h2>
+                <form id="eventForm">
+                    <div class="form-group">
+                        <label for="eventTitle">Event Title:</label>
+                        <input type="text" id="eventTitle" placeholder="Enter event title" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="eventDate">Event Date:</label>
+                        <input type="date" id="eventDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="eventCategory">Category:</label>
+                        <select id="eventCategory" required>
+                            <option value="Conference">Conference</option>
+                            <option value="Workshop">Workshop</option>
+                            <option value="Meetup">Meetup</option>
+                            <option value="Webinar">Webinar</option>
+                            <option value="Social">Social</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="eventDescription">Description:</label>
+                        <textarea id="eventDescription" placeholder="Enter event description"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Add Event</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>My Events</h2>
+                <div class="events-section">
+                    <button class="btn btn-primary" onclick="clearAllEvents()">Clear All Events</button>
+                    <button class="btn btn-secondary" onclick="addSampleEvents()">Add Sample Events</button>
+                </div>
+                
+                <div id="eventsList" class="events-list">
+                    <div class="empty-state">
+                        No events yet. Add your first event!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>DOM Manipulation Demo</h2>
+            <div class="demo-section">
+                <span>You Pressed:</span>
+                <span id="keyDisplay" class="key-display">Meta</span>
+            </div>
+        </div>
+    </div>
+    <script src="/smart_event_dashboard/todo.js"></script>
+</body>
+</html>
